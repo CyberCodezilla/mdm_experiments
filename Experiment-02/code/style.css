@@ -1,0 +1,77 @@
+:root {
+  --bg-dark: #0b132b;
+  --bg-mid: #1c2541;
+  --accent: #fca311;
+  --surface: #ffffff;
+  --surface-2: #f4f7fb;
+  --text-dark: #212529;
+  --text-light: #f8f9fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+  background: linear-gradient(180deg, #f9fbfd 0%, #eef3f9 100%);
+}
+
+.hero-section {
+  min-height: 80vh;
+  background: radial-gradient(circle at top right, #3a506b 0%, var(--bg-dark) 45%, #070b16 100%);
+  color: var(--text-light);
+  padding: 3rem 0;
+}
+
+.badge-label {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+.mockup-card {
+  border-radius: 1rem;
+  background: var(--surface);
+  color: var(--text-dark);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.feature-card,
+.price-card,
+.contact-card {
+  border-radius: 1rem;
+  background: var(--surface);
+  box-shadow: 0 8px 20px rgba(11, 19, 43, 0.08);
+}
+
+.pricing-section {
+  background: var(--surface-2);
+}
+
+.price-card .price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.price-card.featured {
+  border: 2px solid var(--accent);
+  transform: translateY(-4px);
+}
+
+footer {
+  background: var(--bg-mid);
+  color: var(--text-light);
+}
+
+@media (max-width: 576px) {
+  .hero-section {
+    min-height: auto;
+  }
+}

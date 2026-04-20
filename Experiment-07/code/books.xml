@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<library>
+  <book>
+    <title>Atomic Habits</title>
+    <author>James Clear</author>
+    <price>499</price>
+  </book>
+  <book>
+    <title>Deep Work</title>
+    <author>Cal Newport</author>
+    <price>450</price>
+  </book>
+  <book>
+    <title>The Alchemist</title>
+    <author>Paulo Coelho</author>
+    <price>299</price>
+  </book>
+  <book>
+    <title>Rich Dad Poor Dad</title>
+    <author>Robert Kiyosaki</author>
+    <price>399</price>
+  </book>
+</library>

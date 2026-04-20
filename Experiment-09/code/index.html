@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiment 9 - API Search Filter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <section class="panel">
+      <h1>Experiment 9: API Search</h1>
+      <p class="subtitle">Filter API results dynamically while typing</p>
+
+      <div class="toolbar">
+        <input id="searchInput" type="text" placeholder="Search by name, username, or email..." />
+        <button id="reloadBtn" type="button">Reload Data</button>
+      </div>
+
+      <p id="status" class="status">Loading users from public API...</p>
+      <div id="count" class="count"></div>
+      <div id="resultList" class="grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

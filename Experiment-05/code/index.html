@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiment 5 - Weather App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="card">
+      <h1>City Weather Finder</h1>
+      <p class="subtitle">Real-time weather using AJAX and public API</p>
+
+      <form id="weather-form" class="search-row" autocomplete="off">
+        <input id="city-input" type="text" placeholder="Enter city (e.g., Pune)" required />
+        <button type="submit">Get Weather</button>
+      </form>
+
+      <p id="status" class="status">Enter a city and click Get Weather.</p>
+
+      <div id="weather-result" class="result hidden" aria-live="polite">
+        <h2 id="result-city">-</h2>
+        <div class="metrics">
+          <div class="metric">
+            <span class="label">Temperature</span>
+            <span id="result-temp" class="value">-</span>
+          </div>
+          <div class="metric">
+            <span class="label">Humidity</span>
+            <span id="result-humidity" class="value">-</span>
+          </div>
+          <div class="metric">
+            <span class="label">Condition</span>
+            <span id="result-condition" class="value">-</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
